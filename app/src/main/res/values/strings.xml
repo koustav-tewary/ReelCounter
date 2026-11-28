@@ -1,0 +1,3 @@
+<resources>
+    <string name="service_desc">Detects which Instagram Reel is on screen and shows a counter bubble. Only Instagram is read; nothing is stored except the count, and nothing leaves your phone.</string>
+</resources>
